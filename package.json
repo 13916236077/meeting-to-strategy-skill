@@ -1,0 +1,14 @@
+{
+  "name": "meeting-to-strategy-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codex skill for turning meeting transcripts into strategic insight Word reports.",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check scripts/build_report.js",
+    "example": "node scripts/build_report.js scripts/example_content.json outputs/example-report.docx"
+  },
+  "dependencies": {
+    "docx": "^9.6.1"
+  }
+}

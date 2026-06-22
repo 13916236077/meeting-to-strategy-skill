@@ -1,0 +1,8 @@
+node_modules/
+*.docx
+*.tmp
+*.log
+.DS_Store
+dist/
+out/
+outputs/
